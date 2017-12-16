@@ -181,3 +181,5 @@ The block hash must satisfy the data specification according to the degree of di
 Figure 6. ePoW flow chart
 
 The ePoW block window is a system that gives certain constraints on mining attempts after succeeding in mining in a certain PoW cycle. The block window size (Ws) is defined as, f(t) = [(N*0.7) x (cumulative number of blocks currently (t))] / (cumulative block number for 10 years (tm)), and the node factor (N) is calculated from the list of recent successful mining nodes. The reason for the arrival time of the maximum block window size (Wm) being 10 years is because it is set to reach the point of more than 80% of the total block generation by that time.
+
+![](https://github.com/Indrared/Disgram/blob/master/whitepaper9.png)
