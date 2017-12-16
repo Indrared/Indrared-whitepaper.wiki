@@ -1,6 +1,6 @@
 * **[wi]i**
 
-* **[home]
+* **home
 
 * **[whitepaper]**
 
