@@ -336,3 +336,11 @@ The following events can be detected by the watchdog node:
 Abnormal transactions: Transactions that do not have a destination address, and that cause abnormal excessive traffic, unauthorized transactions and IoT contracts
 Detecting status of each node: If it is a full node, it monitors the disk capacity, server status and network status, and notifies watchdog when it reaches a certain level.
 User-device, device-device mapping change monitoring: Detects when contents are changed. Tracks changes when mapping changes are prohibited.
+
+![](https://github.com/Indrared/Disgram/blob/master/whitepaper%2016.png)
+
+Figure 13. Threat detection in the IoT private blockchain
+## Hdac Ecosystem
+# Strategy of the Hdac Ecosystem Development
+
+In order for Hdac to evolve continuously and stably, The Hdac Technology AG will conduct marketing, and public relation activities while HDAC Technology AG implements Hdac Platform Technology, developing the next-generation Industrial platform. These teams will strive together to develop technological progress and synergy ecosystem of Hdac in order to create a virtual circle environment for global technological development as shown below.
