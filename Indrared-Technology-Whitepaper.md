@@ -412,7 +412,45 @@ void ProcessISEvent(hdac_t *hdac, NodeAlias node, NodeEvent ev)
       PowerOnTime = time();
    }
 } 
-
+```
 ## APPENDIX B - Legal Disclaimer
 
 The information in this document is subject to change or update without notice and should not be construed as a commitment by HdacTech.AG. This document is for informational purposes only and does not constitute an offer or solicitation to sell shares or securities in Hdac.io or any related or associated company. Any such offer or solicitation will be made only by means of a confidential offering memorandum and in accordance with the terms of all applicable securities and other laws.
+
+### APPENDIX C - References
+
+Antonopoulos, Andreas, Mastering Bitcoin: Programming the Open Blockchain, O’Reilly Media Inc. (California: 2017).
+
+Arad Networks, “Why SPN Solutions?” http://www.aradnetworks.com/spn_why, (March 2017).
+
+Banafa, Ahmed, “Internet of Things (IoT): Security, Privacy and Safety,” Datafloq, https://datafloq.com/read/internet-of-things-iot-security-privacy-safety/948.
+
+Beecham Research Limited, “IoT Security Threat Map,” http://www.beechamresearch.com/download.aspx?id=43, (2015).
+
+Belson, David [Ed.], “The State of the Internet / Q3 2015,” Akami, https://www.akamai.com/us/en/multimedia/documents/report/q3-2015-soti-connectivity-fi nal.pdf, (December 2015).
+
+Boldt, Bill, “Without Security, is the Internet of Things Just a Toy?” Pubnub, https://www.pubnub.com/blog/2015-01-30-without-security-internet-things-just-toy/, (January 2015).
+
+Buterin, Vitalik, “Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform,” https://github.com/ethereum/wiki/wiki/White-Paper, (2014).
+
+Elasticsearch, “Heart of Elastic Stack,” https://www.elastic.co/kr/products/elasticsearch, (2017).
+
+EYL Partners, “Product Overview” http://www.eylpartners.com/index.php/product-overview/, (2017).
+
+Greenspan, Dr. Gideon, "MultiChain Private Blockchain ? White Paper,” Coin Sciences, http://www.multichain.com/download/MultiChain-White-Paper.pdf, (2014).
+
+Intel Software, “Intel Realsense Camera SR300,” https://software.intel.com/en-us/realsense/sr300, (June 2016).
+
+La Marca, Daniela, “Gartner: hype in 2015 around the internet of things (iot) and wearables,” Mediabuzz, http://www.mediabuzz.com.sg/asian-emarketing-latest-issue/210-asian-e-marketing/digi tal-marketing-trends-a-predictions-week-1/2504-gartner-hype-in-2015-around-the-intern et-of-things-iot-and-wearables, (Jan. 2015).
+
+Modacom, “Smart IoT Gateway (Hub),” http://web.modacom.co.kr/ko/product/product_view.php?cate=IoT%20Products, (Feb. 2017).
+
+Nakamoto, Satoshi, "Bitcoin: A Peer-to-Peer Electronic Cash System,” https://bitcoin.org/bitcoin.pdf, (2008).
+
+P&P Secure, “Domestic DB Security # 1 'P & S Secure,'” http://www.pnpsecure.com/NEWS--NOTICE/page-4, (Sept. 2017).
+
+Postscapes, “Internet-of-Things Software Guide: Find and compare the best IoT Software development tools, OS, language platforms, and frameworks,” https://www.postscapes.com/internet-of-things-software-guide/, (2017).
+
+Sandoval, Kristopher, “Blockchain: Beyond Cryptocurrency,” NordicAPIs, https://nordicapis.com/the-uses-of-blockchain-beyond-cryptocurrency/, (May 2016).
+
+Waterman, Shaun, “Report: IoT security products face huge challenges,” Cyberscoop, https://www.cyberscoop.com/forrester-iot-security-report-q1-2017/, (Jan. 2017).
