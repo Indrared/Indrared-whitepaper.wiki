@@ -92,3 +92,6 @@ Securing Trust between IoT Devices in the Blockchain
 
 The connective structure of the IoT and the network structure of blockchains are very similar, as the Figure below shows.
 
+![](https://github.com/Indrared/Disgram/blob/master/whitepaper5.png)
+
+
