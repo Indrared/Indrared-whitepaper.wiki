@@ -357,3 +357,8 @@ In December 2016, Hyundai BS&C and Doublechain signed an MOU to launch a blockch
 In June 2017, HyundaiPay was launched, the specialized blockchain-based company, for the advancement of blockchain technology and early launch of various services. On 20 July, 2017, HyundaiPay and Doublechain signed a strategic alliance with Elasticsearch Korea, a large data and machine learning company, for the co-development of an Hdac-based blockchain businesses.
 
 ### A Timeline of the Development of the Hdac Ecosystem
+![](https://github.com/Indrared/Disgram/blob/master/whitepaper18.png)
+Table 4. Timeline for Creating the Hdac Ecosystem
+APPENDIX A - Examples
+# Example of a Smart Contract
+JSON header may contain the following simple control commands. JSON data can be passed to user definition function, then users can control the device by interpreting those JSON data:
