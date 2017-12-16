@@ -355,3 +355,5 @@ Hyundai BS&C, Doublechain, HyundaiPay, and BLOKO have formed The Digital Transfo
 In December 2016, Hyundai BS&C and Doublechain signed an MOU to launch a blockchain-based business. And we are pursuing a joint project to maximize the efficiency of blockchain-based platform development/operation, and developing the IoT and blockchain convergence solutions.
 
 In June 2017, HyundaiPay was launched, the specialized blockchain-based company, for the advancement of blockchain technology and early launch of various services. On 20 July, 2017, HyundaiPay and Doublechain signed a strategic alliance with Elasticsearch Korea, a large data and machine learning company, for the co-development of an Hdac-based blockchain businesses.
+
+### A Timeline of the Development of the Hdac Ecosystem
