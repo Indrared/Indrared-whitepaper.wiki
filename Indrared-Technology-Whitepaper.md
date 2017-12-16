@@ -33,4 +33,4 @@ We are creating a reliable ecosystem in which transaction services run across th
 
 The use of private blockchains is only practical if they are able to interact with a public blockchain which is already operating. In this regard, we provide Hdac ? a platform and cryptocurrency-enabled public blockchain that can be effectively used with multiple private blockchains. In other words, with our blockchain-by-use, transactions are possible beyond the P2P settlement of the public blockchain. In a controlled private blockchain network, we implement Hdac*T for mutual contracts and transactions between IoT devices, thereby enabling more accessible, reliable, and secure consumption and M2M transaction processes.
 
-
+https://github.com/Indrared/Disgram/blob/master/whitepaperimage%202.png
