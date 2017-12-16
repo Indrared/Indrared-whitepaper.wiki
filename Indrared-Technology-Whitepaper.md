@@ -138,4 +138,4 @@ Hdac is based on and improved from MultiChain, which is a blockchain improved fr
 Bitcoin generates one block every 10 minutes, and Ethereum generates one block every 12 seconds. When considering the time that is shared on the network, it takes one to two minutes or more to check the outcome of the transfer transaction.
 
 Considering this, Bitcoin processes about 7 transactions per second [TPS] and Ethereum processes about 25 TPS. In particular, Bitcoin is limited to a maximum of 1MB in the current block size, and an alternative is proposed to increase the block size through SegWit2x.
-
+https://github.com/Indrared/Disgram/blob/master/whitepaper6%20part%202.png
