@@ -176,3 +176,5 @@ Hdac ePoW is a consensus algorithm that reduces the mining monopoly by applying 
 
 The block hash must satisfy the data specification according to the degree of difficulty and should not be within a given block window (time spacing). This block window size can be expressed in the form of a time function, Ws = f(t). “F(t)” is a function that increases in proportion to time, and therefore the window size gradually increases with time. This means that there is a great opportunity for early participants, and over time, it becomes increasingly difficult for certain mining nodes to monopolize mining and more equitable distribution can be achieved.
 
+![](https://github.com/Indrared/Disgram/blob/master/whitepage8.png)
+
