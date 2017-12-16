@@ -1,7 +1,7 @@
 * **[wi]i**
 
-*[home]
+* **[home]
 
-**[whitepaper]**
+* **[whitepaper]**
 
-*[more]
+* **[more]
