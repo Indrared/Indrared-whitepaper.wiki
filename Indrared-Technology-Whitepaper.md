@@ -20,3 +20,5 @@ Hdac will solve these three issues by combining blockchain and IoT, allowing aut
 In its architecture the Hdac system uses a combination of public and private blockchains, which allows for previously unattainable transaction speeds. The technology will use quantum random number generation to secure these transactions.
 
 The Hdac system will ultimately ensure the efficiency and security of exponential growth of the IoT industry.
+
+![](https://github.com/Indrared/Disgram/blob/master/whitepaperimage%201.png)
