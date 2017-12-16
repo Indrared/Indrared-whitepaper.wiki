@@ -360,5 +360,59 @@ In June 2017, HyundaiPay was launched, the specialized blockchain-based company,
 ![](https://github.com/Indrared/Disgram/blob/master/whitepaper18.png)
 Table 4. Timeline for Creating the Hdac Ecosystem
 APPENDIX A - Examples
-# Example of a Smart Contract
+## # Example of a Smart Contract
 JSON header may contain the following simple control commands. JSON data can be passed to user definition function, then users can control the device by interpreting those JSON data:
+![](https://github.com/Indrared/Disgram/blob/master/whitepaper19.png)
+## Example of an IoT Contract Program
+
+The following example is a simple IoT Contract program that activates the air conditioner when the user is at home, enabling them to limit the transaction automatically to cover only the amount of the service used:
+    
+  ```      #include "hdac.h"
+NodeAlias AC = "75578a276a3b2d50a1b4ddae16724185ae2d6d25"; // Air conditioner
+NodeAlias TV = "1BZDfv3gjrFi2YpZ4FnPWhgRovbyM5coFmAAEA"; // TV
+NodeAlias IS = “Infrared Sensor”; // Infrared Sensor
+NodeAlias MO = “Management Office”;
+
+hdac_t *hdac = NULL;
+time_t PowerOnTime = 0;
+
+main()
+{
+   hdac = HdacInit();
+
+   IS.AddEvent(hdac, ProcessISEvent);
+   ExecuteContract(hdac); // Wait until the IoT Contract end signal
+
+   HdacExit(hdac);
+}
+
+// Process Event
+void ProcessISEvent(hdac_t *hdac, NodeAlias node, NodeEvent ev)
+{
+   if (hdac == NULL || hdac->disabled == true)
+      return;
+
+   if (ev.GetStatus("motion") == 0 && PowerOnTime > 0)
+   {
+      AC.SetStatus(“power”, “off”); // AC OFF
+      TV.SetStatus(“power”, “off”); // TV OFF
+
+      int elapsed = time() - PowerOnTime;
+
+      if (node.balance > 1) // If the balance is sufficient, pay
+         MO.Pay(0.0001 * elapsed / 60); // Pay exact amount
+      else
+         node.Alert("Low Balance"); // Notify the user
+      PowerOnTime = 0;
+   }
+   else if (ev.GetStatus("motion") == 1 && PowerOnTime <= 0)
+   {
+      AC.SetStatus(“power”, “on”); // AC operation
+      TV.SetStatus(“power”, “on”); // TV operation
+      PowerOnTime = time();
+   }
+} 
+
+## APPENDIX B - Legal Disclaimer
+
+The information in this document is subject to change or update without notice and should not be construed as a commitment by HdacTech.AG. This document is for informational purposes only and does not constitute an offer or solicitation to sell shares or securities in Hdac.io or any related or associated company. Any such offer or solicitation will be made only by means of a confidential offering memorandum and in accordance with the terms of all applicable securities and other laws.
