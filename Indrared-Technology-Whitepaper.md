@@ -195,3 +195,35 @@ The Hdac ePoW consensus algorithm will support a variety of technical methods fo
 ## Enhancing Quantum Random Number Security
 
 Blockchain-based platforms have already been verified with high security. The private key, public key, and wallet address used in blockchain based transactions are created using a pseudo random number. In recent cases, a pseudo random number security vulnerability has been found by analyzing the patterns of pseudo random numbers and creating values for specific purposes. There have been various attempts to compensate for these weaknesses, and a quantum random number method has emerged that cannot be analyzed theoretically. Hdac proposes a method to replace random number generation with quantum random numbers for a private blockchain.
+
+![](https://github.com/Indrared/Disgram/blob/master/whitepaper%2010.png)
+
+Figure 8. Enhanced device security using quantum random numbers
+## DAC Generating, Mining and the Mining Result
+
+Compared with Bitcoin, Hdac’s issuance policy is as follows.
+
+The total DAC amount of the Hdac blockchain is 12 billion. The first mining result begins with 5,000DAC before DAC halving. The block generation cycle is 3 minutes, and halving is set to reduce the mining result by half for every 1,032,000 blocks. That is, the mining result is reduced by half approximately every 71 months since the Genesis block is created. 7% of the DACs will be used for creating platform, and an ecosystem to implement Hdac technology, boost its transaction, and also for liquidity management. Another 7% will be distributed to participants who donated to the Hdac Technology AG.
+
+Such a mechanism is a policy intended to maintain the intrinsic value of the DAC by reducing its supply. The total amount of DAC generated is fixed, rather than inflationary DACs where the generated asset increases to infinity and the asset value declines. It is important to see if the equilibrium price can be maintained at the point where the buyer and the seller’s stocking instincts meet.
+
+Miners who want to mine by participating in the Hdac blockchain network, will receive a mining result and a transaction cost. The Mining result, which is halved roughly for every 6 years, gradually increases the number of transactions included in a block, thereby filling up the total cost.
+
+## Hdac Technology Roadmap
+## Configuration of IoT Blockchain Network
+
+The IoT blockchain network is a permissioned private blockchain that is registered after being authenticated and can operate on a blockchain network. Therefore, it can be said that its personality is different from a public blockchain which access to the network.
+
+The components of the IoT blockchain network are as follows.
+
+ Blockchain node: Records all transaction blocks as a full node. Stores setting information related to user-device, device-device control, billing, and management performed by the administrator.
+
+Administrator: A person who registers users, gateways, and devices in the blockchain and grants access between them. The settings are safely stored in the full node of the blockchain and are transmitted to the following users, gateways, and devices through the network. Each user and device maintains the latest settings related to them. It can also be integrated systematically with the existing IoT operating environment.
+
+User: A person or device with a program running as a simple node that does not store blocks.
+
+Gateway: As it is, a unit used to control many dummy devices or sensors. It can analyze details of the IoT contract and then transmit to dummy devices or sensors. Each device or sensor is connected with an individual address.
+
+Device: As it is, a device that is connected to a gateway or a simple node which does not store blocks. It corresponds to individual addresses and it can also analyze the IoT contract details and operate.
+
+As illustrated in Figure 7 below, the user sends the IoT contract which is attached with a program to the gateway or a device. The device analyzes and operates the received IoT contract. The user can send transactions that access or control explicitly authorized gateways or devices.
