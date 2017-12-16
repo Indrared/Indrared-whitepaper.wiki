@@ -1,7 +1,7 @@
 * **wiki**
 
-* **home
+* **home**
 
-* **[whitepaper]**
+* **whitepaper**
 
-* **[more]
+* **more**
