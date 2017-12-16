@@ -2,6 +2,6 @@
 
 *home
 
-*whitepaper
+**whitepaper**
 
 *more
