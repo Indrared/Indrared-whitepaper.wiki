@@ -1,9 +1,7 @@
-* **indrared**
+**Wiki**
 
-**geting started with indrared**
+* [Whitepaper]()
 
-* [Home](https://gist.github.com/larrybotha/10650410)
 
-* [whitepaper]
 
-* [more]
+
