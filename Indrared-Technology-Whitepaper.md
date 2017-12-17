@@ -414,7 +414,7 @@ void ProcessISEvent(Indrared_t *Indrared, NodeAlias node, NodeEvent ev)
 ```
 ## APPENDIX B - Legal Disclaimer
 
-The information in this document is subject to change or update without notice and should not be construed as a commitment by HdacTech.AG. This document is for informational purposes only and does not constitute an offer or solicitation to sell shares or securities in Indrared.io or any related or associated company. Any such offer or solicitation will be made only by means of a confidential offering memorandum and in accordance with the terms of all applicable securities and other laws.
+The information in this document is subject to change or update without notice and should not be construed as a commitment by Indrared. This document is for informational purposes only and does not constitute an offer or solicitation to sell shares or securities in Indrared.io or any related or associated company. Any such offer or solicitation will be made only by means of a confidential offering memorandum and in accordance with the terms of all applicable securities and other laws.
 
 ### APPENDIX C - References
 
