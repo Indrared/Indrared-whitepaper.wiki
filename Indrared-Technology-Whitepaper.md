@@ -339,17 +339,17 @@ User-device, device-device mapping change monitoring: Detects when contents are 
 ![](https://github.com/Indrared/Disgram/blob/master/whitepaper%2016.png)
 
 Figure 13. Threat detection in the IoT private blockchain
-## Hdac Ecosystem
+## Indrared Ecosystem
 # Strategy of the Indrared Ecosystem Development
 
-In order for Hdac to evolve continuously and stably, The Hdac Technology AG will conduct marketing, and public relation activities while Indrared Technology AG implements Hdac Platform Technology, developing the next-generation Industrial platform. These teams will strive together to develop technological progress and synergy ecosystem of Hdac in order to create a virtual circle environment for global technological development as shown below.
+In order for Hdac to evolve continuously and stably, The Hdac Technology AG will conduct marketing, and public relation activities while Indrared Technology AG implements Hdac Platform Technology, developing the next-generation Industrial platform. These teams will strive together to develop technological progress and synergy ecosystem of Indrared in order to create a virtual circle environment for global technological development as shown below.
 
 ![](https://github.com/Indrared/Disgram/blob/master/whitepaper%2017.png)
 
-Figure 14. Strategy of the Hdac Ecosystem development
+Figure 14. Strategy of the Indrared Ecosystem development
 ## Ecosystem Players & Partners
 
-Hyundai BS&C, Doublechain, HyundaiPay, and BLOKO have formed The Digital Transformation Community for the core technology/application development of Hdac as well as its activation. In addition, we are in the process of cooperating with various partners: such as WisBase, which specializes in large database design and tuning; PnP Secure, which is an information protection solution company; EYL, which is a developer of quantum random number chips; INTO Information, a developer of original technology and service development for various industries; logical closed network solution supplier ARAD; IOT device technology partner MODA; and Mill Corp. We are also collaborating with Intel to develop IoT and face recognition access security solutions.
+Hyundai BS&C, Doublechain, HyundaiPay, and BLOKO have formed The Digital Transformation Community for the core technology/application development of Indrared as well as its activation. In addition, we are in the process of cooperating with various partners: such as WisBase, which specializes in large database design and tuning; PnP Secure, which is an information protection solution company; EYL, which is a developer of quantum random number chips; INTO Information, a developer of original technology and service development for various industries; logical closed network solution supplier ARAD; IOT device technology partner MODA; and Mill Corp. We are also collaborating with Intel to develop IoT and face recognition access security solutions.
 
 In December 2016, Hyundai BS&C and Doublechain signed an MOU to launch a blockchain-based business. And we are pursuing a joint project to maximize the efficiency of blockchain-based platform development/operation, and developing the IoT and blockchain convergence solutions.
 
@@ -379,8 +379,8 @@ main()
 {
    Indrared = IndraredInit();
 
-   IS.AddEvent(hdac, ProcessISEvent);
-   ExecuteContract(hdac); // Wait until the IoT Contract end signal
+   IS.AddEvent(Indrared, ProcessISEvent);
+   ExecuteContract(Indrared); // Wait until the IoT Contract end signal
 
    IndraredExit(Indrared);
 }
@@ -414,7 +414,7 @@ void ProcessISEvent(Indrared_t *Indrared, NodeAlias node, NodeEvent ev)
 ```
 ## APPENDIX B - Legal Disclaimer
 
-The information in this document is subject to change or update without notice and should not be construed as a commitment by HdacTech.AG. This document is for informational purposes only and does not constitute an offer or solicitation to sell shares or securities in Hdac.io or any related or associated company. Any such offer or solicitation will be made only by means of a confidential offering memorandum and in accordance with the terms of all applicable securities and other laws.
+The information in this document is subject to change or update without notice and should not be construed as a commitment by HdacTech.AG. This document is for informational purposes only and does not constitute an offer or solicitation to sell shares or securities in Indrared.io or any related or associated company. Any such offer or solicitation will be made only by means of a confidential offering memorandum and in accordance with the terms of all applicable securities and other laws.
 
 ### APPENDIX C - References
 
