@@ -342,7 +342,7 @@ Figure 13. Threat detection in the IoT private blockchain
 ## Indrared Ecosystem
 # Strategy of the Indrared Ecosystem Development
 
-In order for Hdac to evolve continuously and stably, The Hdac Technology AG will conduct marketing, and public relation activities while Indrared Technology AG implements Hdac Platform Technology, developing the next-generation Industrial platform. These teams will strive together to develop technological progress and synergy ecosystem of Indrared in order to create a virtual circle environment for global technological development as shown below.
+In order for Indrared to evolve continuously and stably, The Indrared Technology AG will conduct marketing, and public relation activities while Indrared Technology AG implements Indrared Platform Technology, developing the next-generation Industrial platform. These teams will strive together to develop technological progress and synergy ecosystem of Indrared in order to create a virtual circle environment for global technological development as shown below.
 
 ![](https://github.com/Indrared/Disgram/blob/master/whitepaper%2017.png)
 
