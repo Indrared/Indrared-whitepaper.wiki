@@ -132,7 +132,7 @@ In addition, we propose an ePoW algorithm for the consensus algorithm to develop
 
 We have examined a number of blockchains that are suitable for implementing IoT environments developed for real-time processing. It is difficult to implement this with Bitcoin. Ethereum has a model more useful for IoT environments, but most devices are developed mainly in C, so we examined blockchain in C. However, it can be developed to be compatible with Ethereum in the future. IOTA has the potential to cope with large volumes of transactions, but it is not a standard blockchain technology that we are targeting, and therefore we excluded it. After reviewing many other platforms, we chose MultiChain, which can effectively implement private blockchains based on the most commonly used Bitcoin.
 
-Indrared is based on and improved from MultiChain, which is a blockchain improved from Bitcoin. Indrared has specifically explored blockchains to efficiently support IoT environments and to provide various services quickly and effectively to private blockchains. We will also set up the appropriate blockchain as MultiChain and make improvements. Therefore, Indrared has some of the characteristic of bitcoin blockchain as well as MultiChain’s optimized characteristics for private blockchains. Hdac will provide a basis for acting as a platform for the IoT. It can be applied to various service fields such as IoT, distribution, logistics, and public data management based on fast transaction processing speeds and transaction scalability.
+Indrared is based on and improved from MultiChain, which is a blockchain improved from Bitcoin. Indrared has specifically explored blockchains to efficiently support IoT environments and to provide various services quickly and effectively to private blockchains. We will also set up the appropriate blockchain as MultiChain and make improvements. Therefore, Indrared has some of the characteristic of bitcoin blockchain as well as MultiChain’s optimized characteristics for private blockchains. Indrared will provide a basis for acting as a platform for the IoT. It can be applied to various service fields such as IoT, distribution, logistics, and public data management based on fast transaction processing speeds and transaction scalability.
 
 Bitcoin generates one block every 10 minutes, and Ethereum generates one block every 12 seconds. When considering the time that is shared on the network, it takes one to two minutes or more to check the outcome of the transfer transaction.
 
@@ -340,9 +340,9 @@ User-device, device-device mapping change monitoring: Detects when contents are 
 
 Figure 13. Threat detection in the IoT private blockchain
 ## Hdac Ecosystem
-# Strategy of the Hdac Ecosystem Development
+# Strategy of the Indrared Ecosystem Development
 
-In order for Hdac to evolve continuously and stably, The Hdac Technology AG will conduct marketing, and public relation activities while HDAC Technology AG implements Hdac Platform Technology, developing the next-generation Industrial platform. These teams will strive together to develop technological progress and synergy ecosystem of Hdac in order to create a virtual circle environment for global technological development as shown below.
+In order for Hdac to evolve continuously and stably, The Hdac Technology AG will conduct marketing, and public relation activities while Indrared Technology AG implements Hdac Platform Technology, developing the next-generation Industrial platform. These teams will strive together to develop technological progress and synergy ecosystem of Hdac in order to create a virtual circle environment for global technological development as shown below.
 
 ![](https://github.com/Indrared/Disgram/blob/master/whitepaper%2017.png)
 
@@ -353,11 +353,11 @@ Hyundai BS&C, Doublechain, HyundaiPay, and BLOKO have formed The Digital Transfo
 
 In December 2016, Hyundai BS&C and Doublechain signed an MOU to launch a blockchain-based business. And we are pursuing a joint project to maximize the efficiency of blockchain-based platform development/operation, and developing the IoT and blockchain convergence solutions.
 
-In June 2017, HyundaiPay was launched, the specialized blockchain-based company, for the advancement of blockchain technology and early launch of various services. On 20 July, 2017, HyundaiPay and Doublechain signed a strategic alliance with Elasticsearch Korea, a large data and machine learning company, for the co-development of an Hdac-based blockchain businesses.
+In June 2017, HyundaiPay was launched, the specialized blockchain-based company, for the advancement of blockchain technology and early launch of various services. On 20 July, 2017, HyundaiPay and Doublechain signed a strategic alliance with Elasticsearch Korea, a large data and machine learning company, for the co-development of an Indrared-based blockchain businesses.
 
-### A Timeline of the Development of the Hdac Ecosystem
+### A Timeline of the Development of the Indrared Ecosystem
 ![](https://github.com/Indrared/Disgram/blob/master/whitepaper18.png)
-Table 4. Timeline for Creating the Hdac Ecosystem
+Table 4. Timeline for Creating the Indrared Ecosystem
 APPENDIX A - Examples
 ## # Example of a Smart Contract
 JSON header may contain the following simple control commands. JSON data can be passed to user definition function, then users can control the device by interpreting those JSON data:
@@ -386,9 +386,9 @@ main()
 }
 
 // Process Event
-void ProcessISEvent(hdac_t *Indrared, NodeAlias node, NodeEvent ev)
+void ProcessISEvent(Indrared_t *Indrared, NodeAlias node, NodeEvent ev)
 {
-   if (Indrared == NULL || hdac->disabled == true)
+   if (Indrared == NULL || Indrared->disabled == true)
       return;
 
    if (ev.GetStatus("motion") == 0 && PowerOnTime > 0)
